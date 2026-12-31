@@ -1,0 +1,8 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "policy_brief": "./labs/lab11_capstone/graph.py:graph",
+    "react_agent": "./labs/lab05_react_from_scratch/main.py:graph"
+  },
+  "env": ".env"
+}

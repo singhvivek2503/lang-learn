@@ -1,0 +1,4 @@
+# Optional: LangGraph Studio / local dev server for lab 11 (`langgraph dev`).
+# On Python 3.15, one dependency (grpcio-tools) has no prebuilt Windows wheel yet, so pip tries to
+# compile it and needs "Microsoft C++ Build Tools". Either install those, or use a Python <= 3.14 venv for this.
+langgraph-cli[inmem]>=0.4
