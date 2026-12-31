@@ -13,22 +13,22 @@ DATASET = "kestrel-support-qa"
 
 EXAMPLES = [
     {"inputs": {"question": "What's the status of order A100 and when will it arrive?"},
-     "outputs": {"answer": "Shipped with UPS, expected 2027-01-04.",
+     "reference_outputs": {"answer": "Shipped with UPS, expected 2027-01-04.",
                  "expected_tools": ["get_order"], "must_include": ["2027-01-04"]}},
     {"inputs": {"question": "Can I get a refund for order A101?"},
-     "outputs": {"answer": "Yes, it was delivered within 30 days, but at $640 it is over $500 so it needs manager approval.",
+     "reference_outputs": {"answer": "Yes, it was delivered within 30 days, but at $640 it is over $500 so it needs manager approval.",
                  "expected_tools": ["get_order", "search_policy"], "must_include": ["manager"]}},
     {"inputs": {"question": "I want my money back for order A103."},
-     "outputs": {"answer": "No. It is a digital licence that was downloaded, and downloaded digital goods are non-refundable.",
+     "reference_outputs": {"answer": "No. It is a digital licence that was downloaded, and downloaded digital goods are non-refundable.",
                  "expected_tools": ["get_order", "search_policy"], "must_include": ["download"]}},
     {"inputs": {"question": "How much does express shipping cost?"},
-     "outputs": {"answer": "$19.99, delivered in 1 to 2 business days.",
+     "reference_outputs": {"answer": "$19.99, delivered in 1 to 2 business days.",
                  "expected_tools": ["search_policy"], "must_include": ["19.99"]}},
     {"inputs": {"question": "What's the combined total of orders A100 and A102?"},
-     "outputs": {"answer": "$165.00 ($120 + $45).",
+     "reference_outputs": {"answer": "$165.00 ($120 + $45).",
                  "expected_tools": ["get_order"], "must_include": ["165"]}},
     {"inputs": {"question": "Where is my order Z999?"},
-     "outputs": {"answer": "There is no order Z999; ask the customer to check the order ID.",
+     "reference_outputs": {"answer": "There is no order Z999; ask the customer to check the order ID.",
                  "expected_tools": ["get_order"], "must_include": []}},
 ]
 

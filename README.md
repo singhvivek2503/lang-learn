@@ -18,8 +18,9 @@ Every lab has a `README.md` (concepts + exercises) and a runnable `main.py` (ref
 | 09 | [LangSmith tracing](labs/lab09_langsmith_tracing/README.md) | auto-tracing, `@traceable`, tags/metadata, threads, feedback, prompt hub | yes |
 | 10 | [LangSmith evaluation](labs/lab10_langsmith_evals/README.md) | datasets, code evaluators, LLM-as-judge, trajectory checks, experiment comparison | yes |
 | 11 | [Capstone: research analyst](labs/lab11_capstone/README.md) | everything combined + LangGraph Studio (`langgraph dev`) | yes |
+| 12 | [Self-improving agent](labs/lab12_self_improving/README.md) | eval-driven prompt optimization: an agent that diagnoses its failures, rewrites its prompt, and proves it on a held-out test split; durable resumable runs; prompt hub versioning | yes |
 
-Suggested pace: 01–03 (day 1), 04–05 (day 2), 06–07 (day 3), 08 (day 4), 09–10 (day 5), 11 (day 6+).
+Suggested pace: 01–03 (day 1), 04–05 (day 2), 06–07 (day 3), 08 (day 4), 09–10 (day 5), 11 (day 6), 12 (day 7).
 If you only care about LangGraph, still skim 01–02: everything later builds on messages and tools.
 
 ## Setup
